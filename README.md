@@ -1,5 +1,11 @@
 # S.I.A. (Smart Insurance Assistant) — Autonomous Multi-Agent Health Reimbursement Platform
 
+<!-- portfolio-summary:start -->
+## Project overview
+**About:** AI-assisted insurance reimbursement workflow prototype for organizing claims, evidence and review steps.
+**Deployment:** No public demo. A secured Google Cloud deployment and privacy review are required before handling real health or identity documents.
+<!-- portfolio-summary:end -->
+
 > **Production-style Multi-Agent AI system that helps Indian employees discover, verify, prepare, and track eligible medical insurance reimbursements with strict human-in-the-loop safety controls.**
 
 [![Google Cloud](https://img.shields.io/badge/Google%20Cloud-Vertex%20AI%20%7C%20Cloud%20Run%20%7C%20Firestore-4285F4?style=flat&logo=googlecloud)](https://cloud.google.com)
